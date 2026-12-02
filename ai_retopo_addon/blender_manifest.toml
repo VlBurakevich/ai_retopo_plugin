@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "ai_retopo_bridge"
+version = "0.1.0"
+name = "AI Retopo Bridge"
+tagline = "Send mesh geometry to a local Rust core"
+maintainer = "Vladislav"
+type = "add-on"
+
+blender_version_min = "5.2.3"
+license = ["SPDX:GPL-3.0-or-later"]
+platforms = ["linux-x64"]
+
+wheels = [
+    "./wheels/ai_retopo_core-0.1.0-cp313-cp313-manylinux_2_34_x86_64.whl",
+]
+
+[build]
+paths = ["__init__.py"]
