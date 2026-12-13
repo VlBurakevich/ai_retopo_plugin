@@ -40,18 +40,14 @@ bash build_addon.sh
 
 ### 1. Исходная модель
 
-_Место для скриншота исходного меша: 219 982 треугольника._
-<!-- ![Исходная модель](docs/screenshots/01-original.png) -->
+![default_model.png](assets/default_model.png)
 
 ### 2. Треугольный LOD с подгонкой GNN
-
-_Место для скриншота объекта `_GNN`: 20 000 треугольников._
-<!-- ![Треугольный LOD с GNN](docs/screenshots/02-gnn-triangles.png) -->
+![LOD_model_2.png](assets/lod_model.png)
 
 ### 3. Четырёхугольная ретопология
 
-_Место для скриншота объекта `_Quad_AI`: 1 760 квадов при цели 2 500._
-<!-- ![Четырёхугольная ретопология](docs/screenshots/03-quad-retopo.png) -->
+![quad_ai_model.png](assets/quad_ai_model.png)
 
 ## Что сделали и к чему пришли
 
