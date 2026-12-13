@@ -1,0 +1,2 @@
+# Only needed when building the add-on from source.
+maturin==1.15.0

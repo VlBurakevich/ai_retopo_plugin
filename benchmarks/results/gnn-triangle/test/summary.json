@@ -1,0 +1,48 @@
+{
+  "split": "test",
+  "comparable": 4,
+  "total": 4,
+  "gains": [
+    {
+      "asset": "penguin",
+      "rms_gain_percent": -0.7201698888039232,
+      "p95_gain_percent": -0.8295900075157014,
+      "silhouette_ok": true,
+      "topology_counts_ok": true,
+      "beats_decimate": true,
+      "passes": false
+    },
+    {
+      "asset": "puppy",
+      "rms_gain_percent": 0.06622621611511725,
+      "p95_gain_percent": -0.04514814033584891,
+      "silhouette_ok": true,
+      "topology_counts_ok": true,
+      "beats_decimate": false,
+      "passes": false
+    },
+    {
+      "asset": "seal",
+      "rms_gain_percent": -0.995200314557132,
+      "p95_gain_percent": -1.1719508882171548,
+      "silhouette_ok": true,
+      "topology_counts_ok": true,
+      "beats_decimate": true,
+      "passes": false
+    },
+    {
+      "asset": "soldier",
+      "rms_gain_percent": -0.8433766787166119,
+      "p95_gain_percent": -0.5980158733744023,
+      "silhouette_ok": true,
+      "topology_counts_ok": true,
+      "beats_decimate": true,
+      "passes": false
+    }
+  ],
+  "passed": 0,
+  "passes_pilot_gate": false,
+  "decimate_pairs": 4,
+  "decimate_wins": 3,
+  "passes_decimate_gate": true
+}

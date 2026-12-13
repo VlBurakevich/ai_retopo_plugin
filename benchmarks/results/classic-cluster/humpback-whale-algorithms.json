@@ -1,0 +1,413 @@
+{
+  "schema_version": 2,
+  "split": "train",
+  "samples": 25000,
+  "seeds": [
+    10,
+    23
+  ],
+  "weights": [
+    0.5,
+    2.0,
+    4.0
+  ],
+  "mesh_api_version": 15,
+  "blender": "5.2.3 LTS",
+  "package_sha256": "cade3e354c0c20de2a8af50e6b64af923f114f2ff33f30115d9d423aa0bb3f16",
+  "manifest_sha256": "558bdb62942ed303c3713ac96b764c70a698ab343a193a543a795243ac8c2532",
+  "generator_sha256": "d0c10cd62319eb7476b289e377d3cdbb264dc135605ad4879828c0b4c47e3209",
+  "asset_sha256": "872476b839766ba599ce88bc48c9a2b360320a5c4cec3fa51f839a34ea0a57e6",
+  "asset": "humpback-whale",
+  "source_triangles": 219982,
+  "source_vertices": 120644,
+  "welded_vertices": 109993,
+  "repeats": 3,
+  "source_edge_counts": [
+    0,
+    0,
+    0
+  ],
+  "rows": [
+    {
+      "target": 43996,
+      "matched_within_one_percent": true,
+      "guarded_matched_within_one_percent": true,
+      "qem": {
+        "triangles": 43996,
+        "seconds": 2.3543512909964193,
+        "rms": 0.0018043478558844677,
+        "p95": 0.004023159661418717,
+        "sample_max": 0.020837609616795927,
+        "silhouette": [
+          0.0401697170545555,
+          0.04476885644768856,
+          0.03397944621053665,
+          0.04594133801594675
+        ],
+        "edge_counts": [
+          0,
+          0,
+          0
+        ],
+        "profile": {
+          "input_copy_ms": 1.061887,
+          "build_ms": 112.236633,
+          "features_ms": 462.068123,
+          "seed_ms": 156.751816,
+          "collapse_ms": 1643.314811,
+          "output_ms": 3.71585,
+          "refine_ms": 0.0,
+          "pushed": 925763,
+          "popped": 189712,
+          "stale": 99633,
+          "rejected": 1476,
+          "rejected_budget": 0,
+          "rejected_topology": 293,
+          "rejected_geometry": 1183,
+          "locked_vertices": 2204,
+          "irregular_vertices": 0,
+          "boundary_vertices": 0,
+          "collapsed": 87993,
+          "compacted": 657783,
+          "peak_queue": 381417
+        },
+        "within_one_percent": true
+      },
+      "qem_soft_sharp": {
+        "triangles": 43996,
+        "seconds": 2.0689130570026464,
+        "rms": 0.0016249627922172933,
+        "p95": 0.003654434654466875,
+        "sample_max": 0.0164678785315364,
+        "silhouette": [
+          0.03765958248076223,
+          0.04671532846715328,
+          0.030959518541731165,
+          0.042879457676954336
+        ],
+        "edge_counts": [
+          0,
+          0,
+          0
+        ],
+        "profile": {
+          "input_copy_ms": 0.8993519999999999,
+          "build_ms": 94.277104,
+          "features_ms": 463.974235,
+          "seed_ms": 157.318447,
+          "collapse_ms": 1265.044339,
+          "output_ms": 3.9494710000000004,
+          "refine_ms": 0.0,
+          "pushed": 929407,
+          "popped": 179615,
+          "stale": 90881,
+          "rejected": 240,
+          "rejected_budget": 0,
+          "rejected_topology": 15,
+          "rejected_geometry": 225,
+          "locked_vertices": 0,
+          "irregular_vertices": 0,
+          "boundary_vertices": 0,
+          "collapsed": 87993,
+          "compacted": 666752,
+          "peak_queue": 384659
+        },
+        "within_one_percent": true
+      },
+      "cluster": {
+        "triangles": 43966,
+        "seconds": 0.6051590049974038,
+        "rms": 0.009365638852027678,
+        "p95": 0.021337424307041268,
+        "sample_max": 0.1205012150631702,
+        "silhouette": [
+          0.2994331485678056,
+          0.375734921932796,
+          0.2741484782116154,
+          0.24402695527874207
+        ],
+        "edge_counts": [
+          725,
+          1002,
+          87
+        ],
+        "profile": null,
+        "within_one_percent": true
+      },
+      "cluster_boundary": {
+        "triangles": 43978,
+        "seconds": 1.0678580759995384,
+        "rms": 0.009294645462143085,
+        "p95": 0.021367170028062106,
+        "sample_max": 0.1246133396266294,
+        "silhouette": [
+          0.3019327462070091,
+          0.40875912408759124,
+          0.3103901400154062,
+          0.23789346865013325
+        ],
+        "edge_counts": [
+          443,
+          223,
+          0
+        ],
+        "profile": null,
+        "within_one_percent": true
+      }
+    },
+    {
+      "target": 21998,
+      "matched_within_one_percent": true,
+      "guarded_matched_within_one_percent": true,
+      "qem": {
+        "triangles": 21998,
+        "seconds": 2.3842843520033057,
+        "rms": 0.0042591043036174754,
+        "p95": 0.008897975630191022,
+        "sample_max": 0.04485312283734589,
+        "silhouette": [
+          0.096,
+          0.134246468734192,
+          0.06718045878969497,
+          0.10411137876127874
+        ],
+        "edge_counts": [
+          0,
+          0,
+          0
+        ],
+        "profile": {
+          "input_copy_ms": 1.103032,
+          "build_ms": 87.767233,
+          "features_ms": 400.51333999999997,
+          "seed_ms": 145.373455,
+          "collapse_ms": 1759.1833299999998,
+          "output_ms": 2.3520160000000003,
+          "refine_ms": 0.0,
+          "pushed": 1004177,
+          "popped": 216268,
+          "stale": 113846,
+          "rejected": 2544,
+          "rejected_budget": 0,
+          "rejected_topology": 538,
+          "rejected_geometry": 2006,
+          "locked_vertices": 2204,
+          "irregular_vertices": 0,
+          "boundary_vertices": 0,
+          "collapsed": 98992,
+          "compacted": 753940,
+          "peak_queue": 381417
+        },
+        "within_one_percent": true
+      },
+      "qem_soft_sharp": {
+        "triangles": 21998,
+        "seconds": 2.07933088199934,
+        "rms": 0.0035484222660378036,
+        "p95": 0.0074799057971008135,
+        "sample_max": 0.07968150451091051,
+        "silhouette": [
+          0.0796957754963729,
+          0.11674060238150828,
+          0.055109312718927404,
+          0.09288652532944094
+        ],
+        "edge_counts": [
+          0,
+          0,
+          0
+        ],
+        "profile": {
+          "input_copy_ms": 0.8844700000000001,
+          "build_ms": 68.85965300000001,
+          "features_ms": 450.680349,
+          "seed_ms": 148.118809,
+          "collapse_ms": 1431.835028,
+          "output_ms": 3.248194,
+          "refine_ms": 0.0,
+          "pushed": 1006302,
+          "popped": 202535,
+          "stale": 102627,
+          "rejected": 285,
+          "rejected_budget": 0,
+          "rejected_topology": 21,
+          "rejected_geometry": 264,
+          "locked_vertices": 0,
+          "irregular_vertices": 0,
+          "boundary_vertices": 0,
+          "collapsed": 98992,
+          "compacted": 764708,
+          "peak_queue": 384659
+        },
+        "within_one_percent": true
+      },
+      "cluster": {
+        "triangles": 21930,
+        "seconds": 0.3310396489978302,
+        "rms": 0.021104183820140177,
+        "p95": 0.046536802930791626,
+        "sample_max": 0.21787992973839762,
+        "silhouette": [
+          0.7499921548937772,
+          0.9164850560398505,
+          0.5987255375694612,
+          0.5278849884620883
+        ],
+        "edge_counts": [
+          462,
+          656,
+          58
+        ],
+        "profile": null,
+        "within_one_percent": true
+      },
+      "cluster_boundary": {
+        "triangles": 22007,
+        "seconds": 0.7848251750037889,
+        "rms": 0.02064263446905685,
+        "p95": 0.046246654263497756,
+        "sample_max": 0.18948469736897178,
+        "silhouette": [
+          0.7856475002980692,
+          0.9457276849131137,
+          0.5330273082120935,
+          0.5217693187387682
+        ],
+        "edge_counts": [
+          390,
+          187,
+          0
+        ],
+        "profile": null,
+        "within_one_percent": true
+      }
+    },
+    {
+      "target": 10998,
+      "matched_within_one_percent": true,
+      "guarded_matched_within_one_percent": false,
+      "qem": {
+        "triangles": 10998,
+        "seconds": 2.1669363110049744,
+        "rms": 0.011924355078945405,
+        "p95": 0.024381625746009498,
+        "sample_max": 0.11826366526910884,
+        "silhouette": [
+          0.2559486095340857,
+          0.38488453463960814,
+          0.20225041317948214,
+          0.29082522934375543
+        ],
+        "edge_counts": [
+          0,
+          0,
+          0
+        ],
+        "profile": {
+          "input_copy_ms": 0.827527,
+          "build_ms": 59.030049,
+          "features_ms": 406.4755,
+          "seed_ms": 143.469885,
+          "collapse_ms": 1537.963497,
+          "output_ms": 1.538948,
+          "refine_ms": 0.0,
+          "pushed": 1044836,
+          "popped": 241468,
+          "stale": 131866,
+          "rejected": 3888,
+          "rejected_budget": 0,
+          "rejected_topology": 772,
+          "rejected_geometry": 3116,
+          "locked_vertices": 2204,
+          "irregular_vertices": 0,
+          "boundary_vertices": 0,
+          "collapsed": 104492,
+          "compacted": 778849,
+          "peak_queue": 381417
+        },
+        "within_one_percent": true
+      },
+      "qem_soft_sharp": {
+        "triangles": 10998,
+        "seconds": 2.2004156750044785,
+        "rms": 0.007194656240123031,
+        "p95": 0.014888847112508583,
+        "sample_max": 0.07448582982296813,
+        "silhouette": [
+          0.1600612626636705,
+          0.20236612702366127,
+          0.11477415165289881,
+          0.1766531879263162
+        ],
+        "edge_counts": [
+          0,
+          0,
+          0
+        ],
+        "profile": {
+          "input_copy_ms": 1.2703460000000002,
+          "build_ms": 97.330874,
+          "features_ms": 489.34305900000004,
+          "seed_ms": 136.74866999999998,
+          "collapse_ms": 1582.628699,
+          "output_ms": 1.6554849999999999,
+          "refine_ms": 0.0,
+          "pushed": 1044820,
+          "popped": 219327,
+          "stale": 113817,
+          "rejected": 321,
+          "rejected_budget": 0,
+          "rejected_topology": 21,
+          "rejected_geometry": 300,
+          "locked_vertices": 0,
+          "irregular_vertices": 0,
+          "boundary_vertices": 0,
+          "collapsed": 104492,
+          "compacted": 793121,
+          "peak_queue": 384659
+        },
+        "within_one_percent": true
+      },
+      "cluster": {
+        "triangles": 11000,
+        "seconds": 0.22314864300278714,
+        "rms": 0.042557262336742986,
+        "p95": 0.09161779407198632,
+        "sample_max": 0.5122412042261382,
+        "silhouette": [
+          1.4862675658365672,
+          1.7821011673151752,
+          1.214574898785425,
+          1.1219307836144972
+        ],
+        "edge_counts": [
+          366,
+          553,
+          52
+        ],
+        "profile": null,
+        "within_one_percent": true
+      },
+      "cluster_boundary": {
+        "triangles": 11153,
+        "seconds": 0.5743459770019399,
+        "rms": 0.040875945812181895,
+        "p95": 0.09062828453018557,
+        "sample_max": 0.39341548402110343,
+        "silhouette": [
+          1.5346264214445833,
+          1.8703411766995581,
+          1.0967927122203254,
+          1.1034708244357483
+        ],
+        "edge_counts": [
+          322,
+          154,
+          0
+        ],
+        "profile": null,
+        "within_one_percent": false
+      }
+    }
+  ]
+}

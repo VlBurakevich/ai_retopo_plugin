@@ -1,0 +1,888 @@
+{
+  "protocol": {
+    "schema": 2,
+    "methods": [
+      "contour",
+      "refined-area",
+      "refined-contour",
+      "refined-contour-strong"
+    ],
+    "features": [
+      "log_faces",
+      "retained_fraction",
+      "mean_bend",
+      "max_bend",
+      "mean_seam",
+      "area_concentration"
+    ],
+    "samples": 25000,
+    "package": "12970dd29943ec7fadacfe3fb73254cb8c1227dc200151ac70edf1a64f1e0e67",
+    "split": "558bdb62942ed303c3713ac96b764c70a698ab343a193a543a795243ac8c2532"
+  },
+  "training_rows": 12,
+  "best_fixed": "refined-contour",
+  "comparisons": [
+    {
+      "asset": "duck",
+      "budget": 123678,
+      "selected": {
+        "trees": "refined-contour",
+        "mlp": "refined-contour"
+      },
+      "decimate_skip": null,
+      "contour": {
+        "triangles": 123678,
+        "error": [
+          0.001691879602274978,
+          0.003678098281976964,
+          0.01797858976472428
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-area": {
+        "triangles": 123678,
+        "error": [
+          0.0016403095291200212,
+          0.0036438768116519604,
+          0.01936587984378077
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour": {
+        "triangles": 123678,
+        "error": [
+          0.001646493632807946,
+          0.0036617005056783117,
+          0.014904962552322607
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour-strong": {
+        "triangles": 123678,
+        "error": [
+          0.0016755125875596816,
+          0.0037412366645217373,
+          0.015963617046359194
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "decimate": {
+        "triangles": 123678,
+        "error": [
+          0.003083580373688776,
+          0.006157348818383873,
+          0.017041048661808778
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      }
+    },
+    {
+      "asset": "duck",
+      "budget": 61838,
+      "selected": {
+        "trees": "refined-area",
+        "mlp": "contour"
+      },
+      "decimate_skip": null,
+      "contour": {
+        "triangles": 61838,
+        "error": [
+          0.004747188237899013,
+          0.009690344050533917,
+          0.042028626783956295
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-area": {
+        "triangles": 61838,
+        "error": [
+          0.004265838383718078,
+          0.008824711362831793,
+          0.0497073267932078
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour": {
+        "triangles": 61838,
+        "error": [
+          0.004275167522635308,
+          0.008824097815220503,
+          0.04896145227301382
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour-strong": {
+        "triangles": 61838,
+        "error": [
+          0.004399050300005927,
+          0.009075336071260386,
+          0.04942456649569483
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "decimate": {
+        "triangles": 61838,
+        "error": [
+          0.0059669574711894696,
+          0.011987814942066636,
+          0.030918699643389443
+        ],
+        "edges": [
+          0,
+          0,
+          0
+        ],
+        "eligible": true
+      }
+    },
+    {
+      "asset": "nurse",
+      "budget": 109397,
+      "selected": {
+        "trees": "refined-contour",
+        "mlp": "contour"
+      },
+      "decimate_skip": null,
+      "contour": {
+        "triangles": 109397,
+        "error": [
+          0.003443868029375884,
+          0.007229086445158481,
+          0.031198851126483008
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-area": {
+        "triangles": 109397,
+        "error": [
+          0.003092252424874231,
+          0.006460930815569377,
+          0.028534598656816516
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour": {
+        "triangles": 109397,
+        "error": [
+          0.0030959637845094615,
+          0.00647202066806745,
+          0.02580849659003066
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour-strong": {
+        "triangles": 109397,
+        "error": [
+          0.003162714192431166,
+          0.006637437668142701,
+          0.024632292569658296
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": true
+      },
+      "decimate": {
+        "triangles": 109397,
+        "error": [
+          0.0031936560963442303,
+          0.006369051376864785,
+          0.017134579123371484
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": true
+      }
+    },
+    {
+      "asset": "nurse",
+      "budget": 54699,
+      "selected": {
+        "trees": "refined-area",
+        "mlp": "refined-area"
+      },
+      "decimate_skip": null,
+      "contour": {
+        "triangles": 64789,
+        "error": [
+          0.43557808597805714,
+          0.9767803888110824,
+          2.6588912061571888
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-area": {
+        "triangles": 64739,
+        "error": [
+          0.5385158975237395,
+          1.143730937470556,
+          3.652668769799147
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-contour": {
+        "triangles": 64789,
+        "error": [
+          0.3933563962955466,
+          0.8722666315633274,
+          2.601542576611959
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-contour-strong": {
+        "triangles": 64847,
+        "error": [
+          0.4698216605394703,
+          1.0242073048761677,
+          3.152786011793771
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": false
+      },
+      "decimate": {
+        "triangles": 54699,
+        "error": [
+          0.006364023068058874,
+          0.012762602695411504,
+          0.032646257808010816
+        ],
+        "edges": [
+          21,
+          0,
+          0
+        ],
+        "eligible": true
+      }
+    },
+    {
+      "asset": "raccoon",
+      "budget": 79999,
+      "selected": {
+        "trees": "refined-contour",
+        "mlp": "contour"
+      },
+      "decimate_skip": null,
+      "contour": {
+        "triangles": 281103,
+        "error": [
+          0.06434328566615571,
+          0.10886566955619358,
+          1.1147209002833676
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-area": {
+        "triangles": 281123,
+        "error": [
+          0.059351117514432845,
+          0.1001004887249145,
+          1.1780906120140142
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-contour": {
+        "triangles": 281103,
+        "error": [
+          0.06354144973377068,
+          0.10791923718620021,
+          1.1147209002833676
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-contour-strong": {
+        "triangles": 281117,
+        "error": [
+          0.06306076653242279,
+          0.10560694453508708,
+          0.887848526515924
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": false
+      },
+      "decimate": {
+        "triangles": 79999,
+        "error": [
+          0.037854500675968815,
+          0.0768997958211459,
+          0.366266896473426
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": true
+      }
+    },
+    {
+      "asset": "raccoon",
+      "budget": 39999,
+      "selected": {
+        "trees": "refined-area",
+        "mlp": "contour"
+      },
+      "decimate_skip": null,
+      "contour": {
+        "triangles": 281103,
+        "error": [
+          0.06434328566615571,
+          0.10886566955619358,
+          1.1147209002833676
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-area": {
+        "triangles": 281123,
+        "error": [
+          0.059351117514432845,
+          0.1001004887249145,
+          1.1780906120140142
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-contour": {
+        "triangles": 281103,
+        "error": [
+          0.06354144973377068,
+          0.10791923718620021,
+          1.1147209002833676
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": false
+      },
+      "refined-contour-strong": {
+        "triangles": 281117,
+        "error": [
+          0.06306076653242279,
+          0.10560694453508708,
+          0.887848526515924
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": false
+      },
+      "decimate": {
+        "triangles": 39999,
+        "error": [
+          0.09422258522489162,
+          0.19820756419264168,
+          1.1142374386629454
+        ],
+        "edges": [
+          7,
+          23,
+          0
+        ],
+        "eligible": true
+      }
+    },
+    {
+      "asset": "spaceship",
+      "budget": 117119,
+      "selected": {
+        "trees": "refined-contour",
+        "mlp": "refined-area"
+      },
+      "decimate_skip": null,
+      "contour": {
+        "triangles": 117119,
+        "error": [
+          0.001813569193509336,
+          0.003949393966572482,
+          0.027228386499339372
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-area": {
+        "triangles": 117119,
+        "error": [
+          0.0017238392891305468,
+          0.0037913647348621366,
+          0.027143231675836533
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour": {
+        "triangles": 117119,
+        "error": [
+          0.001742977184831665,
+          0.0038531248274691152,
+          0.020092797485918867
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour-strong": {
+        "triangles": 117119,
+        "error": [
+          0.0017730133807593545,
+          0.0039108430404027825,
+          0.018571689974880755
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      },
+      "decimate": {
+        "triangles": 117119,
+        "error": [
+          0.0031603718150704737,
+          0.0062834228489892395,
+          0.015432255103759273
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      }
+    },
+    {
+      "asset": "spaceship",
+      "budget": 58559,
+      "selected": {
+        "trees": "refined-area",
+        "mlp": "contour"
+      },
+      "decimate_skip": null,
+      "contour": {
+        "triangles": 58559,
+        "error": [
+          0.0052835994191800795,
+          0.011109563995931987,
+          0.15348216789241176
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-area": {
+        "triangles": 58559,
+        "error": [
+          0.004703917870345672,
+          0.009880553651687987,
+          0.05870500661293479
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour": {
+        "triangles": 58559,
+        "error": [
+          0.004667694060050889,
+          0.009857210746629664,
+          0.055648530897288086
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      },
+      "refined-contour-strong": {
+        "triangles": 58559,
+        "error": [
+          0.004801440536757973,
+          0.010064966424788985,
+          0.10325798310112749
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      },
+      "decimate": {
+        "triangles": 58559,
+        "error": [
+          0.005938705542684841,
+          0.011676128927425072,
+          0.027850749316569674
+        ],
+        "edges": [
+          2,
+          1,
+          0
+        ],
+        "eligible": true
+      }
+    }
+  ],
+  "oracle": [
+    {
+      "asset": "duck",
+      "budget": 123678,
+      "winner": "refined-area",
+      "gain": 0.004311761704402284
+    },
+    {
+      "asset": "duck",
+      "budget": 61838,
+      "winner": "refined-area",
+      "gain": 0.0010563191444498132
+    },
+    {
+      "asset": "nurse",
+      "budget": 109397,
+      "winner": "refined-area",
+      "gain": 0.0014561402803259238
+    },
+    {
+      "asset": "spaceship",
+      "budget": 117119,
+      "winner": "refined-area",
+      "gain": 0.013504288286036337
+    },
+    {
+      "asset": "spaceship",
+      "budget": 58559,
+      "winner": "refined-contour",
+      "gain": 0.0
+    }
+  ],
+  "paired": {
+    "trees": {
+      "refined-contour": [
+        {
+          "asset": "duck",
+          "budget": 123678,
+          "rms_gain": 0.0,
+          "p95_gain": 0.0
+        },
+        {
+          "asset": "duck",
+          "budget": 61838,
+          "rms_gain": 0.002182169205729556,
+          "p95_gain": -6.953091682992962e-05
+        },
+        {
+          "asset": "nurse",
+          "budget": 109397,
+          "rms_gain": 0.0,
+          "p95_gain": 0.0
+        },
+        {
+          "asset": "spaceship",
+          "budget": 117119,
+          "rms_gain": 0.0,
+          "p95_gain": 0.0
+        },
+        {
+          "asset": "spaceship",
+          "budget": 58559,
+          "rms_gain": -0.0077605365366186785,
+          "p95_gain": -0.002368104493079226
+        }
+      ],
+      "contour": [
+        {
+          "asset": "duck",
+          "budget": 123678,
+          "rms_gain": 0.02682576786551716,
+          "p95_gain": 0.004458221352866776
+        },
+        {
+          "asset": "duck",
+          "budget": 61838,
+          "rms_gain": 0.1013968332534394,
+          "p95_gain": 0.08932940700432923
+        },
+        {
+          "asset": "nurse",
+          "budget": 109397,
+          "rms_gain": 0.10102136373950188,
+          "p95_gain": 0.10472495837950024
+        },
+        {
+          "asset": "spaceship",
+          "budget": 117119,
+          "rms_gain": 0.03892435366145164,
+          "p95_gain": 0.024375673816839916
+        },
+        {
+          "asset": "spaceship",
+          "budget": 58559,
+          "rms_gain": 0.10971337961960115,
+          "p95_gain": 0.11062633463329707
+        }
+      ],
+      "decimate": [
+        {
+          "asset": "duck",
+          "budget": 123678,
+          "rms_gain": 0.46604484616098885,
+          "p95_gain": 0.4053121540320006
+        },
+        {
+          "asset": "duck",
+          "budget": 61838,
+          "rms_gain": 0.2850898629133828,
+          "p95_gain": 0.26385989394407017
+        },
+        {
+          "asset": "nurse",
+          "budget": 109397,
+          "rms_gain": 0.03058949019169499,
+          "p95_gain": -0.016167131509834398
+        },
+        {
+          "asset": "spaceship",
+          "budget": 117119,
+          "rms_gain": 0.448489833847984,
+          "p95_gain": 0.38677932075048327
+        },
+        {
+          "asset": "spaceship",
+          "budget": 58559,
+          "rms_gain": 0.20792202332041065,
+          "p95_gain": 0.15378172739422313
+        }
+      ]
+    },
+    "mlp": {
+      "refined-contour": [
+        {
+          "asset": "duck",
+          "budget": 123678,
+          "rms_gain": 0.0,
+          "p95_gain": 0.0
+        },
+        {
+          "asset": "duck",
+          "budget": 61838,
+          "rms_gain": -0.11040987581528516,
+          "p95_gain": -0.09816824942933478
+        },
+        {
+          "asset": "nurse",
+          "budget": 109397,
+          "rms_gain": -0.11237348660444568,
+          "p95_gain": -0.11697517914711675
+        },
+        {
+          "asset": "spaceship",
+          "budget": 117119,
+          "rms_gain": 0.010980003563825558,
+          "p95_gain": 0.016028573008247227
+        },
+        {
+          "asset": "spaceship",
+          "budget": 58559,
+          "rms_gain": -0.13195067011792894,
+          "p95_gain": -0.12704945460667183
+        }
+      ],
+      "contour": [
+        {
+          "asset": "duck",
+          "budget": 123678,
+          "rms_gain": 0.02682576786551716,
+          "p95_gain": 0.004458221352866776
+        },
+        {
+          "asset": "duck",
+          "budget": 61838,
+          "rms_gain": 0.0,
+          "p95_gain": 0.0
+        },
+        {
+          "asset": "nurse",
+          "budget": 109397,
+          "rms_gain": 0.0,
+          "p95_gain": 0.0
+        },
+        {
+          "asset": "spaceship",
+          "budget": 117119,
+          "rms_gain": 0.049476967683354856,
+          "p95_gain": 0.040013539557688715
+        },
+        {
+          "asset": "spaceship",
+          "budget": 58559,
+          "rms_gain": 0.0,
+          "p95_gain": 0.0
+        }
+      ],
+      "decimate": [
+        {
+          "asset": "duck",
+          "budget": 123678,
+          "rms_gain": 0.46604484616098885,
+          "p95_gain": 0.4053121540320006
+        },
+        {
+          "asset": "duck",
+          "budget": 61838,
+          "rms_gain": 0.20442063466681692,
+          "p95_gain": 0.19165051367873776
+        },
+        {
+          "asset": "nurse",
+          "budget": 109397,
+          "rms_gain": -0.07834654874645741,
+          "p95_gain": -0.13503346376160885
+        },
+        {
+          "asset": "spaceship",
+          "budget": 117119,
+          "rms_gain": 0.4545454174378193,
+          "p95_gain": 0.396608373178001
+        },
+        {
+          "asset": "spaceship",
+          "budget": 58559,
+          "rms_gain": 0.11031126544263614,
+          "p95_gain": 0.04852335350308845
+        }
+      ]
+    }
+  }
+}

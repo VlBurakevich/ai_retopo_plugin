@@ -1,0 +1,26 @@
+# IDEs and local environments
+.idea/
+.vscode/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Native build output; the current installable ZIP is kept in the repository.
+/ai_retopo_core/target/
+/ai_retopo_addon/wheels/
+/build/
+/dist/
+*.so
+*.whl
+*.zip
+!/ai_retopo_bridge-linux-x64.zip
+!/benchmarks/results/gnn-triangle/retopo-gnn-training-linux-x64.zip
+
+# Local benchmark assets, Blender backups and training checkpoints
+/blend/*
+!/blend/README.md
+*.blend[0-9]*
+*.pt
+*.npz

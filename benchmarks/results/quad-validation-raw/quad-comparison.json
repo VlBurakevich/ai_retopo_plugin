@@ -1,0 +1,96 @@
+{
+  "split": "validation",
+  "model_sha256": "c8a119a8426cb4bf51153ba9444f381b2047bce415e9882d8e4a93374531abfb",
+  "package_sha256": "cade3e354c0c20de2a8af50e6b64af923f114f2ff33f30115d9d423aa0bb3f16",
+  "epochs": 30,
+  "target_quads": 2500,
+  "samples_per_direction": 25000,
+  "voxel_fraction": null,
+  "blender": "5.2.3 LTS",
+  "silhouette_views": [
+    "XY",
+    "XZ",
+    "YZ",
+    "diagonal"
+  ],
+  "assets": [
+    {
+      "asset": "duck",
+      "error": "QuadriFlow \u043d\u0435 \u043f\u043e\u0441\u0442\u0440\u043e\u0438\u043b quad-\u0441\u0435\u0442\u043a\u0443. \u041f\u0440\u043e\u0432\u0435\u0440\u044c\u0442\u0435 \u0441\u0432\u044f\u0437\u043d\u043e\u0441\u0442\u044c \u0438 \u043e\u0440\u0438\u0435\u043d\u0442\u0430\u0446\u0438\u044e \u0433\u0440\u0430\u043d\u0435\u0439 \u0438\u0441\u0445\u043e\u0434\u043d\u0438\u043a\u0430."
+    },
+    {
+      "asset": "nurse",
+      "source_triangles": 546981,
+      "base_seconds": 63.854220638997504,
+      "quads": 2006,
+      "triangles": 4012,
+      "methods": {
+        "QuadriFlow": {
+          "rms": 0.2897404613486789,
+          "p95": 0.37823865547619717,
+          "maximum": 3.9495372913749383,
+          "silhouette": [
+            7.357731046117356,
+            5.38657816878258,
+            3.3705320196186044,
+            5.642312849527422
+          ],
+          "fit_seconds": 0.0,
+          "edge_counts": [
+            6,
+            0,
+            0
+          ],
+          "guard_scale": null,
+          "moved_vertices": 0
+        },
+        "Fixed": {
+          "rms": 0.27084757145151517,
+          "p95": 0.33308557510054243,
+          "maximum": 3.9495372913749383,
+          "silhouette": [
+            6.302660938488693,
+            4.882705097477719,
+            3.649244983796456,
+            4.900907937127794
+          ],
+          "fit_seconds": 3.282467093995365,
+          "edge_counts": [
+            6,
+            0,
+            0
+          ],
+          "guard_scale": 1.0,
+          "moved_vertices": 1386
+        },
+        "GNN": {
+          "rms": 0.2701813431454558,
+          "p95": 0.32844617068689114,
+          "maximum": 3.9495372913749383,
+          "silhouette": [
+            6.281432139883431,
+            4.85577920730442,
+            3.5878112712975097,
+            4.881878233705379
+          ],
+          "fit_seconds": 4.815342878006049,
+          "edge_counts": [
+            6,
+            0,
+            0
+          ],
+          "guard_scale": 1.0,
+          "moved_vertices": 1386
+        }
+      }
+    },
+    {
+      "asset": "raccoon",
+      "error": "QuadriFlow \u043d\u0435 \u043f\u043e\u0441\u0442\u0440\u043e\u0438\u043b quad-\u0441\u0435\u0442\u043a\u0443. \u041f\u0440\u043e\u0432\u0435\u0440\u044c\u0442\u0435 \u0441\u0432\u044f\u0437\u043d\u043e\u0441\u0442\u044c \u0438 \u043e\u0440\u0438\u0435\u043d\u0442\u0430\u0446\u0438\u044e \u0433\u0440\u0430\u043d\u0435\u0439 \u0438\u0441\u0445\u043e\u0434\u043d\u0438\u043a\u0430."
+    },
+    {
+      "asset": "spaceship",
+      "error": "QuadriFlow \u043d\u0435 \u043f\u043e\u0441\u0442\u0440\u043e\u0438\u043b quad-\u0441\u0435\u0442\u043a\u0443. \u041f\u0440\u043e\u0432\u0435\u0440\u044c\u0442\u0435 \u0441\u0432\u044f\u0437\u043d\u043e\u0441\u0442\u044c \u0438 \u043e\u0440\u0438\u0435\u043d\u0442\u0430\u0446\u0438\u044e \u0433\u0440\u0430\u043d\u0435\u0439 \u0438\u0441\u0445\u043e\u0434\u043d\u0438\u043a\u0430."
+    }
+  ]
+}

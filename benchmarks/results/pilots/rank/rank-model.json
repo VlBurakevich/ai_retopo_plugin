@@ -1,0 +1,39 @@
+{
+  "provenance": {
+    "schema": 1,
+    "samples": 50000,
+    "level": 0,
+    "package": "b44a8998f104d215534bff2dd9291457416bff2e721dbf0c753dbdf034b4492f",
+    "split": "558bdb62942ed303c3713ac96b764c70a698ab343a193a543a795243ac8c2532"
+  },
+  "features": [
+    "relative_qem_cost",
+    "normal_dispersion",
+    "valence",
+    "relative_edge_length",
+    "relative_displacement",
+    "protected_endpoint",
+    "remaining_face_fraction"
+  ],
+  "min_gain": 0.002,
+  "coefficients": [
+    -0.0005814525892808645,
+    -0.006966335024673014,
+    0.0024539320895061657,
+    5.976925171024973e-06,
+    -0.0005668109057310701,
+    0.0,
+    0.0
+  ],
+  "training_pairs": 36,
+  "training_assets": [
+    "hot-cocoa-mug",
+    "humpback-whale",
+    "lobster",
+    "realistic-snowman"
+  ],
+  "logo_pair_mae": 0.0006345787393437308,
+  "neutral_pair_mae": 0.0005295208528927589,
+  "best_observed_pair_gain": 0.0013418946969776411,
+  "pairs_above_min_gain": 0
+}

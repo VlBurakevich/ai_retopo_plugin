@@ -1,0 +1,822 @@
+{
+  "blender": "5.2.3 LTS",
+  "asset": "humpback-whale.blend",
+  "source_triangles": 219982,
+  "source_vertices": 120644,
+  "target_triangles": 40000,
+  "samples_per_direction": 25000,
+  "decimate_ratios_by_budget": {
+    "40000": 0.18183305906846925
+  },
+  "cached": {
+    "triangles": 40000,
+    "median_seconds": 2.2456112510044477,
+    "seconds": [
+      2.2683987819982576,
+      2.169238297996344,
+      2.2456112510044477
+    ],
+    "rms_percent_bbox": 0.009311270140045746,
+    "p95_percent_bbox": 0.019352957333959003,
+    "sample_max_percent_bbox": 0.06368134679277247,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.16146338970926372,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.19404915912031048,
+          "bands_percent": [
+            0.19461760681161624,
+            0.1586981711925034,
+            0.20741508944775733,
+            0.315662892073354
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.2843398835374998,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.11333842096911906,
+          "bands_percent": [
+            0.1721108680841909,
+            0.049552049472766195,
+            0.0999837864130141,
+            0.23529411764705882
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.2988419872992155,
+        "positive_x_flipper": 0.29737934452636144,
+        "tail": 0.27277686852154936
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.91989,
+      "build_ms": 95.958196,
+      "features_ms": 380.74976799999996,
+      "seed_ms": 117.301581,
+      "collapse_ms": 1205.787679,
+      "output_ms": 3.794194,
+      "refine_ms": 0.0,
+      "pushed": 900758,
+      "popped": 195915,
+      "stale": 101485,
+      "rejected": 4439,
+      "rejected_budget": 0,
+      "rejected_topology": 183,
+      "rejected_geometry": 4256,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 626059,
+      "peak_queue": 390154,
+      "blender_read_ms": 187.71120400197105,
+      "native_call_ms": 1810.6247350006015,
+      "blender_create_ms": 258.55808099731803
+    }
+  },
+  "optimal": {
+    "triangles": 40000,
+    "median_seconds": 2.1341175679990556,
+    "seconds": [
+      2.1341175679990556,
+      2.0594123949995264,
+      2.1442526940008975
+    ],
+    "rms_percent_bbox": 0.00581973976713886,
+    "p95_percent_bbox": 0.012129691941918293,
+    "sample_max_percent_bbox": 0.036922004972857914,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.09502692429521697,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.12242975984931721,
+          "bands_percent": [
+            0.09729401033748859,
+            0.1032667556607813,
+            0.14071468246620997,
+            0.21527986382296987
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.14600813752019778,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.06723933425504106,
+          "bands_percent": [
+            0.08604309324920231,
+            0.023785455194148777,
+            0.06755296152183311,
+            0.16459937687378756
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.1680463060932346,
+        "positive_x_flipper": 0.19198612745401622,
+        "tail": 0.20249221183800623
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.91132,
+      "build_ms": 89.965812,
+      "features_ms": 354.212617,
+      "seed_ms": 127.27893600000002,
+      "collapse_ms": 1179.0259970000002,
+      "output_ms": 3.42012,
+      "refine_ms": 0.0,
+      "pushed": 916488,
+      "popped": 200205,
+      "stale": 106064,
+      "rejected": 2956,
+      "rejected_budget": 0,
+      "rejected_topology": 186,
+      "rejected_geometry": 2770,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 632867,
+      "peak_queue": 389460,
+      "blender_read_ms": 112.24920400127303,
+      "native_call_ms": 1800.1387210024404,
+      "blender_create_ms": 197.29997999820625
+    }
+  },
+  "area": {
+    "triangles": 40000,
+    "median_seconds": 2.134737854998093,
+    "seconds": [
+      2.1917629900053726,
+      2.134737854998093,
+      2.119815928999742
+    ],
+    "rms_percent_bbox": 0.003265646654240043,
+    "p95_percent_bbox": 0.007097934912918182,
+    "sample_max_percent_bbox": 0.034434908777158324,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.060293907249575895,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.09545520199451132,
+          "bands_percent": [
+            0.14894522463371634,
+            0.08816009873931059,
+            0.014825247396315926,
+            0.14531242170666933
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.13435364215199486,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.06346088467495184,
+          "bands_percent": [
+            0.07170771933598652,
+            0.04359889021006738,
+            0.048640760957682536,
+            0.14111006585136407
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.15562749003984064,
+        "positive_x_flipper": 0.21060455896927652,
+        "tail": 0.18698870276587456
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.747648,
+      "build_ms": 83.309195,
+      "features_ms": 319.003462,
+      "seed_ms": 117.526056,
+      "collapse_ms": 1287.7920279999998,
+      "output_ms": 3.595485,
+      "refine_ms": 0.0,
+      "pushed": 913374,
+      "popped": 250480,
+      "stale": 156690,
+      "rejected": 3196,
+      "rejected_budget": 0,
+      "rejected_topology": 376,
+      "rejected_geometry": 2820,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 597981,
+      "peak_queue": 370805,
+      "blender_read_ms": 110.65343600057531,
+      "native_call_ms": 1827.4866490028217,
+      "blender_create_ms": 192.78113099426264
+    }
+  },
+  "curvature": {
+    "triangles": 40000,
+    "median_seconds": 2.1532746219963883,
+    "seconds": [
+      2.200414541999635,
+      2.0976387330010766,
+      2.1532746219963883
+    ],
+    "rms_percent_bbox": 0.0059215082025055816,
+    "p95_percent_bbox": 0.012349719438444956,
+    "sample_max_percent_bbox": 0.041975107742414135,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.10830915110148363,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.12305915001287099,
+          "bands_percent": [
+            0.11855905152758778,
+            0.0932001662489452,
+            0.14071468246620997,
+            0.22529288074496845
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.15184550693038468,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.06421928240618319,
+          "bands_percent": [
+            0.08245796436381887,
+            0.023784983746927772,
+            0.0648508430609598,
+            0.15288721627660826
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.1431772908366534,
+        "positive_x_flipper": 0.17963330029732408,
+        "tail": 0.21806853582554517
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.7376560000000001,
+      "build_ms": 82.237518,
+      "features_ms": 341.05863600000004,
+      "seed_ms": 125.421643,
+      "collapse_ms": 1212.9680270000001,
+      "output_ms": 4.032183,
+      "refine_ms": 0.0,
+      "pushed": 917887,
+      "popped": 201031,
+      "stale": 106524,
+      "rejected": 3117,
+      "rejected_budget": 0,
+      "rejected_topology": 175,
+      "rejected_geometry": 2942,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 633312,
+      "peak_queue": 389875,
+      "blender_read_ms": 111.22713700024178,
+      "native_call_ms": 1792.2417230001884,
+      "blender_create_ms": 225.1833800037275
+    }
+  },
+  "contour-light": {
+    "triangles": 40000,
+    "median_seconds": 2.2236370730024646,
+    "seconds": [
+      2.4253110549980192,
+      2.2236370730024646,
+      2.209075942002528
+    ],
+    "rms_percent_bbox": 0.003271946753813557,
+    "p95_percent_bbox": 0.007128292582429603,
+    "sample_max_percent_bbox": 0.03444223551237554,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.06029513959857744,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.0872940112540193,
+          "bands_percent": [
+            0.13072292819359155,
+            0.08312342569269521,
+            0.01111934766493699,
+            0.13528409660286603
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.11878103397916463,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.05968615658927613,
+          "bands_percent": [
+            0.07887566327262298,
+            0.04756148312558213,
+            0.03513323604129506,
+            0.11761938367442955
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.14940239043824702,
+        "positive_x_flipper": 0.20439764633013316,
+        "tail": 0.17139295730757245
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.716192,
+      "build_ms": 89.477503,
+      "features_ms": 360.83539399999995,
+      "seed_ms": 131.791345,
+      "collapse_ms": 1306.273202,
+      "output_ms": 3.466541,
+      "refine_ms": 0.0,
+      "pushed": 913707,
+      "popped": 250558,
+      "stale": 156697,
+      "rejected": 3280,
+      "rejected_budget": 0,
+      "rejected_topology": 397,
+      "rejected_geometry": 2883,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 598186,
+      "peak_queue": 371143,
+      "blender_read_ms": 110.80378200131236,
+      "native_call_ms": 1906.1161970021203,
+      "blender_create_ms": 229.9639990014839
+    }
+  },
+  "contour": {
+    "triangles": 40000,
+    "median_seconds": 2.2536042450010427,
+    "seconds": [
+      2.3064838869977393,
+      2.1484212879950064,
+      2.2536042450010427
+    ],
+    "rms_percent_bbox": 0.00333371908851789,
+    "p95_percent_bbox": 0.007224434581273364,
+    "sample_max_percent_bbox": 0.047056716362588256,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.06540155533073772,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.09419802937722543,
+          "bands_percent": [
+            0.13375892992856056,
+            0.08689847990630077,
+            0.007412898443291327,
+            0.17534191673763838
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.10516680623989717,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.05364442060247973,
+          "bands_percent": [
+            0.08246092069410584,
+            0.03963535473642489,
+            0.029730533257655612,
+            0.09998823667803788
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.14937449430509742,
+        "positive_x_flipper": 0.2353378336533102,
+        "tail": 0.23366305787055067
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.790474,
+      "build_ms": 90.265786,
+      "features_ms": 366.440195,
+      "seed_ms": 117.905995,
+      "collapse_ms": 1314.021957,
+      "output_ms": 3.386027,
+      "refine_ms": 0.0,
+      "pushed": 914163,
+      "popped": 247408,
+      "stale": 153551,
+      "rejected": 3224,
+      "rejected_budget": 0,
+      "rejected_topology": 383,
+      "rejected_geometry": 2841,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 584984,
+      "peak_queue": 372567,
+      "blender_read_ms": 123.62275199848227,
+      "native_call_ms": 1934.8896980009158,
+      "blender_create_ms": 189.0967909930623
+    }
+  },
+  "contour-strong": {
+    "triangles": 40000,
+    "median_seconds": 2.1948471879950375,
+    "seconds": [
+      2.1948471879950375,
+      2.1204508160008118,
+      2.2503367440003785
+    ],
+    "rms_percent_bbox": 0.003380852262619831,
+    "p95_percent_bbox": 0.007294474760292107,
+    "sample_max_percent_bbox": 0.056448735172066146,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.07765958533868776,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.08729291482974741,
+          "bands_percent": [
+            0.12767897856817145,
+            0.07808760925967909,
+            0.007412898443291327,
+            0.16532237863834479
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.08959002824033499,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.04306990169483841,
+          "bands_percent": [
+            0.0717128617017462,
+            0.029729461896739667,
+            0.01621753115117442,
+            0.09410657569697682
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.14940239043824702,
+        "positive_x_flipper": 0.1796444279254166,
+        "tail": 0.23366305787055067
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.7497060000000001,
+      "build_ms": 82.26934,
+      "features_ms": 351.091513,
+      "seed_ms": 121.107647,
+      "collapse_ms": 1256.818236,
+      "output_ms": 3.694382,
+      "refine_ms": 0.0,
+      "pushed": 915198,
+      "popped": 245915,
+      "stale": 151993,
+      "rejected": 3205,
+      "rejected_budget": 0,
+      "rejected_topology": 394,
+      "rejected_geometry": 2811,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 587171,
+      "peak_queue": 374179,
+      "blender_read_ms": 109.1818639979465,
+      "native_call_ms": 1830.587710996042,
+      "blender_create_ms": 187.75422100588912
+    }
+  },
+  "adaptive": {
+    "triangles": 40000,
+    "median_seconds": 2.2328236809989903,
+    "seconds": [
+      2.2328236809989903,
+      2.2272984859955614,
+      2.3495251660060603
+    ],
+    "rms_percent_bbox": 0.0034001904564216366,
+    "p95_percent_bbox": 0.007345482398462676,
+    "sample_max_percent_bbox": 0.04501607810992451,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.06642481222216545,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.09356710456908894,
+          "bands_percent": [
+            0.12767897856817145,
+            0.08437862072439675,
+            0.007412898443291327,
+            0.19033308289506637
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.10515656644337124,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.052889664603969745,
+          "bands_percent": [
+            0.0824638772363845,
+            0.04558065794688863,
+            0.027027757506959647,
+            0.08234809717075466
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.16802539050345386,
+        "positive_x_flipper": 0.19202180376610506,
+        "tail": 0.2569493109086662
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.773122,
+      "build_ms": 95.529184,
+      "features_ms": 394.906627,
+      "seed_ms": 127.555375,
+      "collapse_ms": 1237.709649,
+      "output_ms": 3.496038,
+      "refine_ms": 0.0,
+      "pushed": 915206,
+      "popped": 245690,
+      "stale": 151572,
+      "rejected": 3372,
+      "rejected_budget": 0,
+      "rejected_topology": 488,
+      "rejected_geometry": 2884,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 587670,
+      "peak_queue": 374848,
+      "blender_read_ms": 118.58331699477276,
+      "native_call_ms": 1919.8030080005992,
+      "blender_create_ms": 217.49631500279065
+    }
+  },
+  "refined-area": {
+    "triangles": 40000,
+    "median_seconds": 5.889121854001132,
+    "seconds": [
+      5.793810987997858,
+      5.889121854001132,
+      6.109236914999201
+    ],
+    "rms_percent_bbox": 0.0030709624446664838,
+    "p95_percent_bbox": 0.006725795599920227,
+    "sample_max_percent_bbox": 0.029098442238531804,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.07661817587446879,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.11236378245367348,
+          "bands_percent": [
+            0.15496809480401094,
+            0.09693948206619582,
+            0.01853018567246044,
+            0.23023023023023023
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.15179822512844465,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.08307843359389751,
+          "bands_percent": [
+            0.11825837663501165,
+            0.05547740286501159,
+            0.0594385756355875,
+            0.15867418899858957
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.21762109059255114,
+        "positive_x_flipper": 0.20428376872601214,
+        "tail": 0.3111387678904792
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.862859,
+      "build_ms": 81.892589,
+      "features_ms": 323.866437,
+      "seed_ms": 116.39458599999999,
+      "collapse_ms": 1287.554531,
+      "output_ms": 3.8867279999999997,
+      "refine_ms": 3745.5022700000004,
+      "pushed": 913374,
+      "popped": 250480,
+      "stale": 156690,
+      "rejected": 3196,
+      "rejected_budget": 0,
+      "rejected_topology": 376,
+      "rejected_geometry": 2820,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 597981,
+      "peak_queue": 370805,
+      "blender_read_ms": 114.60526299924823,
+      "native_call_ms": 5568.311161994643,
+      "blender_create_ms": 201.72312000067905
+    }
+  },
+  "baseline": {
+    "triangles": 40000,
+    "median_seconds": 4.55393347399513,
+    "seconds": [
+      4.55393347399513,
+      4.483994287998939,
+      5.008434112998657
+    ],
+    "rms_percent_bbox": 0.009311270140045746,
+    "p95_percent_bbox": 0.019352957333959003,
+    "sample_max_percent_bbox": 0.06368134679277247,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.16146338970926372,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.19404915912031048,
+          "bands_percent": [
+            0.19461760681161624,
+            0.1586981711925034,
+            0.20741508944775733,
+            0.315662892073354
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.2843398835374998,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.11333842096911906,
+          "bands_percent": [
+            0.1721108680841909,
+            0.049552049472766195,
+            0.0999837864130141,
+            0.23529411764705882
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.2988419872992155,
+        "positive_x_flipper": 0.29737934452636144,
+        "tail": 0.27277686852154936
+      }
+    },
+    "profile_medians": {
+      "input_copy_ms": 0.830041,
+      "build_ms": 83.176445,
+      "features_ms": 351.52139700000004,
+      "seed_ms": 111.30197199999999,
+      "collapse_ms": 3615.6692829999997,
+      "output_ms": 4.645432,
+      "refine_ms": 0.0,
+      "pushed": 3102892,
+      "popped": 713117,
+      "stale": 618687,
+      "rejected": 4439,
+      "rejected_budget": 0,
+      "rejected_topology": 183,
+      "rejected_geometry": 4256,
+      "locked_vertices": 22713,
+      "irregular_vertices": 0,
+      "boundary_vertices": 20592,
+      "collapsed": 89991,
+      "compacted": 2118129,
+      "peak_queue": 1202170,
+      "blender_read_ms": 114.59332799859112,
+      "native_call_ms": 4171.07673099963,
+      "blender_create_ms": 228.93936299806228
+    }
+  },
+  "decimate_40000": {
+    "triangles": 40000,
+    "median_seconds": 2.3096899269949063,
+    "seconds": [
+      2.3096899269949063,
+      2.302540725999279,
+      2.594440671004122
+    ],
+    "rms_percent_bbox": 0.004678850965466172,
+    "p95_percent_bbox": 0.009693148290821,
+    "sample_max_percent_bbox": 0.027740104779534768,
+    "silhouette": {
+      "resolution": 1024,
+      "diagonal_difference_percent": 0.08174275554828954,
+      "long_axis": "Y",
+      "views": {
+        "XY": {
+          "difference_percent": 0.09167917312921112,
+          "bands_percent": [
+            0.07296828919765286,
+            0.07556579891940908,
+            0.10741138560687433,
+            0.1653306613226453
+          ]
+        },
+        "XZ": {
+          "difference_percent": 0.1187648456057007,
+          "bands_percent": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "YZ": {
+          "difference_percent": 0.060441220912662436,
+          "bands_percent": [
+            0.050204403643405296,
+            0.03567394018669362,
+            0.056746021023049695,
+            0.15873015873015872
+          ]
+        }
+      },
+      "regions_percent": {
+        "negative_x_flipper": 0.1058398705018055,
+        "positive_x_flipper": 0.1733960862026257,
+        "tail": 0.15584820384945064
+      }
+    }
+  }
+}

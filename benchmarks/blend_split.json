@@ -1,0 +1,10 @@
+{
+  "train": [
+    "bicolor-sphynx-cat", "cat", "christmas-stollen", "firefighter",
+    "hedgehog", "hot-cocoa-mug", "humpback-whale", "lobster", "meerkat",
+    "poinsettia-plant", "rat", "realistic-nutcracker", "realistic-snowman",
+    "squirrel", "witch", "astronaut-in-spacesuit"
+  ],
+  "validation": ["duck", "nurse", "raccoon", "spaceship"],
+  "test": ["penguin", "puppy", "seal", "soldier"]
+}

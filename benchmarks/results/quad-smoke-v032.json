@@ -1,0 +1,51 @@
+{
+  "original_humpback": {
+    "fixed_candidate_rms_percent": 0.37426881936017403,
+    "fixed_candidate_p95_percent": 0.29663944944302795,
+    "training_epochs": 30,
+    "gnn_candidate_rms_percent": 0.3738531957198913,
+    "gnn_candidate_p95_percent": 0.2936465053129302,
+    "quads": 1760,
+    "target_quads": 2500,
+    "selected_method": "GNN",
+    "voxel_prepared": false,
+    "gnn_applied": true,
+    "gnn_scale": 1.0,
+    "quadriflow_rms_percent": 0.3804419999939778,
+    "quadriflow_p95_percent": 0.36392671294381307,
+    "surface_rms_percent": 0.3738531957198913,
+    "surface_p95_percent": 0.2936465053129302
+  },
+  "humpback_lod_20000": {
+    "fixed_candidate_rms_percent": 0.37550884569110843,
+    "fixed_candidate_p95_percent": 0.28880329664502213,
+    "training_epochs": 30,
+    "gnn_candidate_rms_percent": 0.3752606056174499,
+    "gnn_candidate_p95_percent": 0.2859166630153045,
+    "quads": 2191,
+    "target_quads": 2500,
+    "selected_method": "GNN",
+    "voxel_prepared": false,
+    "gnn_applied": true,
+    "gnn_scale": 1.0,
+    "quadriflow_rms_percent": 0.3815693291105387,
+    "quadriflow_p95_percent": 0.34388021793019563,
+    "surface_rms_percent": 0.3752606056174499,
+    "surface_p95_percent": 0.2859166630153045
+  },
+  "simulated_fit_failure": {
+    "fixed_fit_error": "Simulated fitting failure",
+    "training_epochs": 30,
+    "gnn_fit_error": "Simulated fitting failure",
+    "quads": 1760,
+    "target_quads": 2500,
+    "selected_method": "QuadriFlow",
+    "voxel_prepared": false,
+    "gnn_applied": false,
+    "gnn_scale": 0.0,
+    "quadriflow_rms_percent": 0.3804419999939778,
+    "quadriflow_p95_percent": 0.36392671294381307,
+    "surface_rms_percent": 0.3804419999939778,
+    "surface_p95_percent": 0.36392671294381307
+  }
+}

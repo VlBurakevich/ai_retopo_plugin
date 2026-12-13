@@ -1,0 +1,39 @@
+{
+  "split": "validation",
+  "comparable": 3,
+  "total": 4,
+  "gains": [
+    {
+      "asset": "duck",
+      "rms_gain_percent": -0.6843482148559898,
+      "p95_gain_percent": -0.7307726032412365,
+      "silhouette_ok": true,
+      "topology_counts_ok": true,
+      "beats_decimate": true,
+      "passes": false
+    },
+    {
+      "asset": "nurse",
+      "rms_gain_percent": -0.7213350435721466,
+      "p95_gain_percent": -0.7576489542653331,
+      "silhouette_ok": true,
+      "topology_counts_ok": true,
+      "beats_decimate": false,
+      "passes": false
+    },
+    {
+      "asset": "spaceship",
+      "rms_gain_percent": -0.6130812084013337,
+      "p95_gain_percent": -1.1618750387650811,
+      "silhouette_ok": true,
+      "topology_counts_ok": true,
+      "beats_decimate": true,
+      "passes": false
+    }
+  ],
+  "passed": 0,
+  "passes_pilot_gate": false,
+  "decimate_pairs": 3,
+  "decimate_wins": 2,
+  "passes_decimate_gate": true
+}

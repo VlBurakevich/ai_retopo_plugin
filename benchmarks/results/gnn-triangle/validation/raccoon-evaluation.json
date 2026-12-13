@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "protocol": {
+      "schema": 1,
+      "level": 0,
+      "package": "895b9ecc9d618fb905bd84bcd4b4adcf7bfc9a35c1dfca7b3680a2c8db08f5f6",
+      "split": "558bdb62942ed303c3713ac96b764c70a698ab343a193a543a795243ac8c2532",
+      "code": "05b30cf93bd2b5cc1865ddbcb5c3e6c43c0fc78cee488ba6caadca5b548d5073"
+    },
+    "asset": "raccoon",
+    "split": "validation",
+    "asset_sha256": "7bbd22021aa025c52688668b2f0dbe77b6b1610f007f60bbb1907c2dd1d3efe9"
+  },
+  "budget": 79999,
+  "actual": 281103,
+  "comparable": false,
+  "reason": "budget_miss"
+}
